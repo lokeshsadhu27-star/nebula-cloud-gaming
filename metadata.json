@@ -1,0 +1,5 @@
+{
+  "name": "Nebula Cloud Gaming",
+  "description": "A high-fidelity AI Cloud Gaming simulator with playable mini-games, real-time network metrics simulation, and adaptive streaming quality logic.",
+  "requestFramePermissions": []
+}
